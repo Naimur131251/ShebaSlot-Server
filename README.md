@@ -32,7 +32,7 @@
 
 **ShebaSlot** is a doctor appointment booking platform for Bangladesh: patients search verified doctors by department, location and fee, book time slots, pay online, and get AI symptom triage (Bangla, Banglish & English) that recommends the right department. Doctors (operators) manage their own slots, patient queue, prescriptions and analytics, while admins verify doctors and monitor platform revenue.
 
-This repository is the **backend API**: a single-file Express server (`index.js`, ESM) with MongoDB (native driver). It also runs fully in **demo mode** with zero configuration on in-memory seeded data.
+This repository is the **backend API**: a single-file Express server (`index.js`, ESM) with MongoDB (native driver). It also runs fully in **demo mode** with zero configuration on in-memory seeded data..
 
 - **Live API:** https://caresync-server-mlr2.onrender.com
 - **Live client:** https://shebaslot.vercel.app
